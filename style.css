@@ -1,0 +1,78 @@
+body{
+margin:0;
+font-family:Arial;
+text-align:center;
+}
+
+.menu{
+position:fixed;
+top:0;
+width:100%;
+background:#333;
+padding:10px;
+}
+
+/*
+.hidden {
+    display: none;
+}
+*/
+.logo{
+color:white;
+position:relative;
+cursor:pointer;
+}
+
+.author{
+display:none;
+position:absolute;
+background:white;
+color:black;
+padding:10px;
+top:30px;
+}
+
+.logo:hover .author{
+display:block;
+}
+
+.centerButtons{
+margin-top:150px;
+}
+
+.bigBtn{
+display:inline-block;
+padding:30px 60px;
+margin:20px;
+background:#4CAF50;
+color:white;
+font-size:30px;
+text-decoration:none;
+border-radius:10px;
+}
+
+.content{
+margin-top:60px;
+padding:20px;
+}
+
+.task{
+display:none;
+padding:20px;
+border:1px solid #ccc;
+margin-top:30px;
+}
+/*
+:target{
+display:block;
+background:#f0f0f0;
+}
+*/
+
+.task {
+    display: none;
+}
+
+.task:target {
+    display: block;
+}

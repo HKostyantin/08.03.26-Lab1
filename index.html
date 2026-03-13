@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="menu">
+        <div class="logo">
+            LOG
+            <div class="author">
+
+                <p>Голубничий Костянтин 211-А<br></p>
+            </div>
+        </div>
+    </nav>
+
+    <div class="centerButtons">
+        <a href="#task1" class="bigBtn">Школяреві</a>
+        <a href="#task2" class="bigBtn">Редактору</a>
+        <a href="#task3" class="bigBtn">Фінансисту</a>
+    </div>
+
+    <div class="content">
+
+        <section id="task1" class="task">
+            <h2>Знайти суму і добуток цифр натурального числа, що вводиться</h2>
+            <p>Введіть натуральні числа без пробілів.</p>
+            <input type="text" id="numInput">
+            <button class="btn1">Обчислити</button>
+            <div id="result1"></div>
+        </section>
+
+        <section id="task2" class="task">
+            <h2>Обчислити кількість введених слів у тексті</h2>
+            <p>Обчислити кількість слів.</p>
+            <textarea id="textInput"></textarea>
+            <button class="btn2">Обчислити</button>
+            <div id="result2"></div>
+        </section>
+
+        <section id="task3" class="task">
+            <h2>Правопис грошової одиниці. У залежності від суми виводити поряд з числом правильний варіант написання гривні. Наприклад, 241 гривня, 242 гривні, тощо</h2>
+            <p>Введіть невід’ємне число (0–99).</p>
+            <input type="text" id="moneyInput">
+            <button class="btn3">Показати</button>
+            <div id="result3"></div>
+        </section>
+
+    </div>
+
+    <script src="script1.js"></script>
+    <script src="script2.js"></script>
+    <script src="script3.js"></script>
+
+</body>
+
+</html>
